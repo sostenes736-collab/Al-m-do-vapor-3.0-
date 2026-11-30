@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR"><head><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f3eee5" name="theme-color"/>
+<meta content="Estudos e atividades do Além do Vapor — educação, prevenção e apoio." name="description"/>
+<title>Estudos e atividades | Além do Vapor</title>
+<link href="logo-alem-do-vapor.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head></head><body><div class="announcement"><span class="dot"></span> ALÉM DO VAPOR · EDUCAÇÃO, PREVENÇÃO E APOIO <span class="announcement-right">Informação para escolhas conscientes e um futuro com mais possibilidades.</span></div><header class="header">
+<a aria-label="Além do Vapor — início" class="logo" href="index.html"><img alt="Além do Vapor" src="logo-alem-do-vapor.png"/></a>
+<button aria-controls="nav" aria-expanded="false" aria-label="Abrir menu de navegação" class="menu-button" id="menuButton" type="button"><span aria-hidden="true" class="menu-icon">☰</span><span class="menu-label">Menu</span></button>
+<nav aria-label="Navegação principal" id="nav">
+<a href="index.html">Início</a><a href="informacoes.html">Informações</a><a href="videos.html">Vídeos</a><a href="atividades.html">Estudos e atividades</a><a href="apoio.html">Ajuda e apoio</a>
+</nav></header><nav aria-label="Acesso rápido às páginas" class="quick-nav">
+<a href="index.html">Início</a><a href="informacoes.html">Informações</a><a href="videos.html">Vídeos</a><a href="atividades.html">Estudos e atividades</a><a href="apoio.html">Ajuda e apoio</a>
+</nav><main id="inicio"><section class="page-intro"><div class="section-kicker">ALÉM DO VAPOR · ESTUDOS E ATIVIDADES</div><h1>Estudos e atividades</h1><p>Explore este espaço no seu ritmo. Use o menu para conhecer as outras áreas do projeto.</p></section><section class="mission-section" id="missoes">
+<div class="mission-heading">
+<div>
+<div class="section-kicker">ALÉM DO VAPOR QUEST · TRILHA DE DESCOBERTAS</div>
+<h2>Aprenda jogando.<br/><em>Avance no seu ritmo.</em></h2>
+<p>Uma trilha de desafios rápidos. Responda, descubra algo novo e desbloqueie a próxima etapa. Sem ranking, sem pressão — só conhecimento que fica com você.</p>
+</div>
+<div class="xp-orb"><strong id="missionXp">0</strong><span>XP</span><small>SEUS PONTOS</small></div>
+</div>
+<div class="quest-dashboard">
+<div class="quest-level"><span class="quest-level-icon">✦</span><div><b id="questLevel">Nível 1 · Curioso</b><small id="missionProgressText">0 de 4 etapas concluídas</small></div></div>
+<div class="quest-progress"><div class="quest-progress-label"><span>SUA JORNADA</span><b id="missionPercent">0%</b></div><div class="mission-track"><i id="missionProgressBar"></i></div></div>
+<div class="quest-streak"><span>🏅</span><b id="questBadges">0/4</b><small>conquistas</small></div>
+</div>
+<div class="quest-layout">
+<div class="quest-path-wrap">
+<div class="quest-path-title"><span>MAPA DE MISSÕES</span><span>TOQUE PARA EXPLORAR</span></div>
+<div class="quest-path" id="questPath">
+<button class="quest-node node-a active" data-stage="0"><span class="node-icon">☁</span><span class="node-number">01</span><b>A nuvem</b><small>O que você inala?</small><i>COMEÇAR</i></button>
+<span class="path-connector connector-a"></span>
+<button class="quest-node node-b locked" data-stage="1" disabled=""><span class="node-icon">♡</span><span class="node-number">02</span><b>Seu corpo</b><small>Conheça as rotas</small><i>BLOQUEADA</i></button>
+<span class="path-connector connector-b"></span>
+<button class="quest-node node-c locked" data-stage="2" disabled=""><span class="node-icon">✋</span><span class="node-number">03</span><b>Na pressão</b><small>Seu limite importa</small><i>BLOQUEADA</i></button>
+<span class="path-connector connector-c"></span>
+<button class="quest-node node-d locked" data-stage="3" disabled=""><span class="node-icon">✦</span><span class="node-number">04</span><b>Seu próximo passo</b><small>Escolha seu caminho</small><i>BLOQUEADA</i></button>
+</div>
+<div class="quest-map-note">✧ Cada etapa leva cerca de 1 minuto. Você pode voltar e rever o que aprendeu.</div>
+</div>
+<div aria-live="polite" class="quest-challenge" id="questChallenge">
+<div class="challenge-top"><span id="challengeTag">MISSÃO 01 · A NUVEM</span><span class="challenge-reward">+25 XP</span></div>
+<div class="challenge-art" id="challengeArt">☁</div>
+<div class="challenge-kicker">DESAFIO RÁPIDO</div>
+<h3 id="challengeTitle">O que existe no aerossol do vape?</h3>
+<p id="challengePrompt">Escolha a alternativa mais correta:</p>
+<div class="challenge-options" id="challengeOptions">
+<button data-answer="0" type="button">É apenas vapor de água.</button>
+<button data-answer="1" type="button">Pode conter nicotina, partículas e outras substâncias.</button>
+<button data-answer="2" type="button">É só um aroma sem outras substâncias.</button>
+</div>
+<div class="challenge-feedback" hidden="" id="challengeFeedback"></div>
+<div class="challenge-bottom"><span id="challengeHint">DICA: pense no que forma o aerossol.</span><button disabled="" id="challengeContinue" type="button">Conferir resposta</button></div>
+</div>
+</div>
+<p class="mission-footnote">O XP e as medalhas são simbólicos. O progresso fica salvo somente neste navegador e não representa avaliação de saúde ou conhecimento escolar.</p>
+</section><section class="pulse-section" id="pulso">
+<div class="pulse-copy"><div class="section-kicker">CHECK-IN EXPRESS · 10 SEGUNDOS</div><h2>Como você<br/><em>chega hoje?</em></h2><p>Sem questionário longo. Escolha uma opção e receba uma ideia simples para o seu momento. Você não precisa contar nada pessoal.</p></div>
+<div class="pulse-card"><span class="pulse-label">SEU PULSO DE HOJE</span><div aria-label="Como você está hoje?" class="pulse-options" role="group"><button data-pulse="curioso" type="button">✨ Quero descobrir</button><button data-pulse="pressao" type="button">🗣️ Estou sob pressão</button><button data-pulse="mudanca" type="button">🌱 Quero mudar algo</button><button data-pulse="apoio" type="button">💬 Preciso conversar</button></div><p aria-live="polite" id="pulseFeedback">Escolha o que combina com seu momento. Sem pontos, sem nota e sem cobrança.</p></div>
+</section><section class="journey-section" id="jornada">
+<div class="journey-copy">
+<div class="section-kicker">SEU PROGRESSO, UM DIA DE CADA VEZ</div>
+<h2>Minha sequência<br/><em>sem vape.</em></h2>
+<p>Registre os dias em que você ficou sem usar. Sua sequência cresce a cada confirmação diária. Se acontecer uma recaída, isso não apaga seu esforço: você pode recomeçar sem culpa.</p>
+<div class="journey-small">🔥 Não é uma corrida. É a sua jornada.</div>
+</div>
+<div class="streak-card">
+<div class="streak-top"><span>MINHA SEQUÊNCIA</span><span aria-hidden="true" class="streak-flame">🔥</span></div>
+<div class="streak-count"><strong id="dayCount">0</strong><span>dias na sequência</span></div>
+<p id="streakMessage">Todo começo conta. Registre seu primeiro dia.</p>
+<div class="streak-stats">
+<div><strong id="totalDays">0</strong><span>dias registrados no total</span></div>
+<div><strong id="bestStreak">0</strong><span>melhor sequência</span></div>
+</div>
+<div aria-label="Últimos sete dias" class="streak-calendar" id="streakCalendar"></div>
+<div class="streak-buttons">
+<button class="button button-light" id="saveDate" type="button">✓ Hoje fiquei sem usar</button>
+<button class="reset-button" id="resetDate" type="button">Hoje usei / quero recomeçar</button>
+</div>
+<div class="streak-foot">Os registros são autorrelatados e ficam salvos somente neste navegador. Não há competição nem cobrança.</div>
+</div>
+</section><section class="study-section" id="estudos">
+<div class="study-intro"><div class="section-kicker">ALÉM DO VAPOR STUDY · SEU ESPAÇO</div><h2>Estude no seu ritmo.<br/><em>Chegue mais longe.</em></h2><p>Um cantinho rápido para organizar tarefas e começar a estudar sem complicação — aberto a todo estudante.</p></div>
+<div class="study-layout">
+<div class="study-welcome"><span>MISSÃO DE HOJE</span><h3>Um passo de cada vez.</h3><p>Escolha uma tarefa pequena e dê o primeiro passo. Não precisa resolver tudo agora.</p></div>
+<div class="study-columns">
+<div class="study-panel"><div class="study-panel-top"><span>01 / PLANO RÁPIDO</span><b id="studyCount">0 tarefas</b></div><h3>O que você precisa fazer?</h3><form class="study-form" id="studyForm"><input aria-label="Nome da tarefa" id="studyTask" maxlength="90" placeholder="Ex.: revisar biologia" required=""/><button class="button button-dark" type="submit">Adicionar +</button></form><ul class="study-list" id="studyList"><li class="study-empty">Sua lista começa com uma tarefa pequena.</li></ul></div>
+<div class="study-panel study-focus"><div class="study-panel-top"><span>02 / FOCO LEVE</span><b>SEM PRESSÃO</b></div><h3>25 minutos para começar.</h3><div class="study-clock" id="studyClock">25:00</div><div class="study-presets"><button data-study-min="15" type="button">15 min</button><button class="chosen" data-study-min="25" type="button">25 min</button><button data-study-min="45" type="button">45 min</button></div><div class="study-actions"><button class="button button-dark" id="studyStart" type="button">Começar</button><button class="button button-outline" id="studyReset" type="button">Reiniciar</button></div><p aria-live="polite" id="studyTimerMessage">Deixe o celular de lado, se puder, e comece pelo primeiro item.</p></div>
+</div>
+<p class="study-privacy">Suas tarefas ficam salvas somente neste navegador. Este espaço é uma ferramenta de organização; dificuldades de concentração podem ter várias causas e não devem ser atribuídas automaticamente ao vape.</p>
+</div>
+</section></main><footer>
+<a class="logo footer-logo" href="#inicio"><img alt="Além do Vapor" src="logo-alem-do-vapor.svg"/></a>
+<p>Projeto acadêmico sobre conscientização dos cigarros eletrônicos e apoio ao desenvolvimento acadêmico.</p>
+<a class="back-top" href="#inicio">Voltar ao início ↑</a>
+<small>Conteúdo educativo; não substitui orientação profissional.</small>
+</footer><script src="script.js"></script><script src="missions.js"></script></body></html>
